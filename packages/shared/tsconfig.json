@@ -1,0 +1,12 @@
+{
+    "compilerOptions": {
+        "outDir": "dist",
+        "declaration": true,
+        "emitDeclarationOnly": false,
+        "module": "commonjs",
+        "target": "es6",
+        "strict": true,
+        "rootDir": "."
+    },
+    "include": ["src"]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "jobfinder",
+  "version": "1.0.0",
+  "description": "Aplikacja do szukania i tworzenia ofert pracy",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "pnpm --parallel --filter api --filter web dev"
+  },
+  "keywords": [],
+  "author": "Marcel",
+  "license": "ISC",
+  "packageManager": "pnpm@10.33.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ]
+}
